@@ -25,3 +25,9 @@ cat ~/.ssh/github.pub
 ```
 
 Copy and add new ssh key at github setting.
+
+Test connection:
+
+```
+ssh -T git@github.com
+```
