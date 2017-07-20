@@ -12,3 +12,16 @@ INSTALL DOCKER ON AWS
 ---
 
 http://www.bogotobogo.com/DevOps/Docker/Docker_Install_On_Ubuntu_14.php
+
+SETUP GITHUB ON AWS
+---
+
+```
+ ssh-keygen -t rsa -C "email"
+```
+
+```
+cat ~/.ssh/github.pub
+```
+
+Copy and add new ssh key at github setting.
